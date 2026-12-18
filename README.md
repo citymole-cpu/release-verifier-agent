@@ -120,3 +120,10 @@ Exit code: `0` for `PASS` / `NEEDS HUMAN REVIEW`, `1` for `FAIL`,
   as in the real workflow.
 - Free-tier OpenRouter models are rate-limited; if a call is throttled the
   run fails loudly instead of inventing an assessment.
+## Hire me
+
+I build custom web tools, Telegram bots, and Chrome extensions — including the verification and deployment workflow behind [DevToolBox](https://zapbits.xyz/tools/). You can hire me on Fiverr: [fiverr.com/citymole](https://www.fiverr.com/citymole)
+
+- [Fast online tool website or landing page](https://www.fiverr.com/citymole/build-a-fast-online-tool-website-or-landing-page-with-seo-basics)
+- [Custom Telegram bot](https://www.fiverr.com/citymole/build-a-custom-telegram-bot-for-your-group-or-business)
+- [Chrome extension development](https://www.fiverr.com/citymole/develop-a-chrome-extension-with-popup-content-script-and-options-page)
